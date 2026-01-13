@@ -1,0 +1,1 @@
+FROM liferay/portal:7.4.3.125-ga125
